@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <!-- Inicio con fila de botones hacia abajo -->
+    <div class="intro">
+      <img
+        id="intro-img"
+        class="intro-img"
+        src="assets/art/kuromi-mood-emblem.jpg"
+        alt="Foto principal"
+      />
+
+      <div class="menu-stack">
+        <a class="menu-btn btn-pink" href="#razones">Razones por las cuales aún te adoro</a>
+        <a class="menu-btn btn-purple" href="#carta">Carta</a>
+        <a class="menu-btn btn-plum" href="#fotos">Mis fotos favoritas tuyas</a>
+        <a class="menu-btn btn-light" href="#recuerdos">Cosas que me recuerdan a usted</a>
+      </div>
+    </div>
+
+    <!-- Todo junto hacia abajo, sin secciones recargadas -->
+    <div id="razones" class="block">
+      <h2>Razones por las cuales aún te adoro</h2>
+      <ul id="reasons-list" class="reasons-list"></ul>
+    </div>
+
+    <div id="carta" class="block">
+      <h2>Carta</h2>
+      <div class="letter-box">
+        <p>
+          Ola, muy cursi aja, pero sabe que a mi me gusta hacer mensajes largos, normalmente cartas para poder demostrarle un poquito mas lo mucho y lo que amo hablar y convivir con usted, en un principio dude mucho en si escribirle o no, yo tenia miedo que quizas usted me guardara mucho odio o algo por el estilo, al final no se de donde agarre huevos y decidi hacerlo, creame que fue lo mejor, usted sigue siendo esa niña tan hermosa en todo sentido, unica y diferente a las demas, literalmente es la misma mujer de la cual yo me enamore hace un año, y aunque ahorita andemos de contrabando creame y se lo juro que yo la sigo amando demasiado, nisiquiera un poquito, demasiado, es la mujer mas linda, mas cariñosa, mas tierna, no se literalmente sus cualidades son las que siempre me han gustado en alguien JAJAJAJA
+        </p>
+        <p>
+          Realmente no se que ira a hacer de nosotros en un futuro, si seguiremos hablando, si volveremos en algun momento o cualquier otra cosa, pero de verdad, aunque sea todo a escondidas JAJAJA, quiero estar con usted siempre, porque no se, con usted he tenido una quimica que nunca he tenido ni llegare a tener con nadie jamas, se lo digo enserio, yo por usted mato a quien sea, hago lo que sea para verla feliz. Y por eso me pone triste ver como me la estan tratando ahorita porque usted no se merece eso, usted se merece lo mejor del mundo, el mejor trato, las mejores palabras y alguien que la haga sentir amada y que le demuestre que usted vale la pena en cada maldito argumento posible
+        </p>
+        <p>
+          Creame que siempre estare para ayudarte cuando te sientas mal o cuando me la traten mallll, sabe que nunca la voy a juzgar por nada porque pucha amo como es usted, con sus cosas buenas y con sus casi ninguna cosa mala, sabe que amo cada cosa suya, de su vida, su gato, su familia, todo todo inclusive usted puede pensar que sus gustos son raros, pero para mi son los mejores gustos que alguien puede tener, te adoro y te mando millones de besos hermosa!! &lt;3
+        </p>
+      </div>
+    </div>
+
+    <div id="fotos" class="block">
+      <h2>Mis fotos favoritas tuyas</h2>
+      <div id="photos-grid" class="photos-grid"></div>
+    </div>
+
+    <div id="recuerdos" class="block">
+      <h2>Cosas que me recuerdan a usted</h2>
+      <div id="memories-grid" class="memories-grid"></div>
+    </div>
+  </main>
+
+  <dialog id="lightbox" class="lightbox">
+    <div class="lightbox-inner">
+      <div class="lightbox-top">
+        <strong id="lightbox-title"></strong>
+        <button id="lightbox-close" class="small-btn" type="button">Cerrar</button>
+      </div>
+      <div id="lightbox-content" class="lightbox-content"></div>
+      <p id="lightbox-text" class="lightbox-text"></p>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
